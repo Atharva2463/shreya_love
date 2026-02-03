@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Happy Birthday ❤️</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<audio id="bgMusic" loop>
+  <source src="voh.mpeg">
+</audio>
+
+<audio id="voice">
+  <source src="voice.m4a">
+</audio>
+
+<!-- PAGE 1 -->
+<div class="page active" id="page1" style="background-image:url('bg1.jpeg')">
+  <h1>Happy Birthday Darling 🎂</h1>
+  <button onclick="startMusic(); go(1)">Proceed ❤️</button>
+</div>
+
+<!-- PAGE 2 -->
+<div class="page" id="page2" style="background-image:url('bg2.jpeg')">
+  <div class="collage">
+    <img src="p1.jpeg">
+    <img src="p2.jpeg">
+    <img src="p3.jpeg">
+    <img src="p4.jpeg">
+    <img src="p5.jpeg">
+    <img src="p6.jpeg">
+    <img src="p7.jpeg">
+    <img src="p8.jpeg">
+    <img src="p9.jpeg">
+    <img src="p10.jpeg">
+    <img src="p11.jpeg">
+    <img src="p12.jpeg">
+    <img src="p13.jpeg">
+    <img src="p14.jpeg">
+    <img src="p15.jpeg">
+    <img src="p16.jpeg">
+    <img src="p17.jpeg">
+    <img src="p18.jpeg">
+    <img src="p19.jpeg">
+    <img src="p20.jpeg">
+    <img src="p21.jpeg">
+
+  </div>
+
+  <div class="overlay">
+    <div class="caption" id="caption">
+      Over these 21 years, you have grown into this beautiful woman each and every passing day.<br><br>
+      Happy Birthday my love. May God give you everything that you want.<br><br>
+      And most importantly Shreya, I love you.<br>
+      Loaaaaadddddsssssssssss and loaaaaadddddsssssssssss dear ❤️
+    </div>
+    <button id="p2btn" onclick="go(2)">Proceed ❤️</button>
+  </div>
+</div>
+
+<!-- PAGE 3 -->
+<div class="page" id="page3" style="background-image:url('bg3.jpeg')">
+  <h1>Listen to this 🎧</h1>
+  <button onclick="playVoice()">Play Audio</button>
+  <button id="p3btn" onclick="go(3)">Proceed ❤️</button>
+</div>
+
+<!-- PAGE 4 -->
+<div class="page" id="page4" style="background-image:url('bg4.jpeg')">
+  <video id="finalVideo" controls muted>
+    <source src="love.mp4" type="video/mp4">
+  </video>
+  <button onclick="go(4)">One last thing ❤️</button>
+</div>
+
+<!-- PAGE 5 -->
+<div class="page" id="page5" style="background-image:url('bg5.jpeg')">
+  
+  <div class="finalMessage">
+    No matter where life takes you,<br>
+    I will always be with you sweetheart.<br><br>
+    I love you. Always. ❤️
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
